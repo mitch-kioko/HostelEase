@@ -1,0 +1,52 @@
+{
+  "name": "Comfort Hostels",
+  "warden": {
+    "name": "Kylian Mbappe",
+    "phone": "0798654321",
+    "staff_no": "W001"
+  },
+  "rooms": [
+    {
+      "type": "Single",
+      "room_number": "A1",
+      "fee": 14500.0,
+      "occupants": [
+        "261199BSIT"
+      ]
+    }
+  ],
+  "students": [
+    {
+      "student_id": "261199BSIT",
+      "name": "Sherlyn Muthoni",
+      "phone": "0768932144",
+      "course": "BSc IT"
+    },
+    {
+      "student_id": "255677BBA",
+      "name": "Jesse Barnabs",
+      "phone": "0702633124",
+      "course": "BBA"
+    }
+  ],
+  "bookings": [
+    {
+      "booking_id": "B0001",
+      "student_id": "261199BSIT",
+      "room_number": "A1",
+      "fee": 14500.0,
+      "start": "2026-12-10",
+      "end": null
+    }
+  ],
+  "payments": [
+    {
+      "payment_id": "P0001",
+      "student_id": "261199BSIT",
+      "amount": 14500.0,
+      "method": "M-Pesa",
+      "reference": "TRANSACT-0001",
+      "paid_on": "2026-12-10"
+    }
+  ]
+}
