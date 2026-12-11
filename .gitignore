@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+hostel_data.json
+*.tmp
+test_data.json
