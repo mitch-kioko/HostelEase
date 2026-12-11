@@ -45,7 +45,7 @@ class TestStudents(unittest.TestCase):
         s.update(name="", phone="0799999999", course=None)
         self.assertEqual((s.name, s.phone, s.course), ("Lynn Njeri", "0799999999", "BSIT"))
 
-    def test_abstract_classes_cLynnot_be_created(self):
+    def test_abstract_classes_cannot_be_created(self):
         # Person is abstract because 'role' is not implemented.
         self.assertTrue(inspect.isabstract(Person))
         self.assertTrue(inspect.isabstract(Room))
@@ -66,7 +66,7 @@ class TestRoomsPolymorphism(unittest.TestCase):
         self.assertIn("private", rooms[0].describe())
         self.assertIn("shared", rooms[1].describe())
 
-    def test_occupants_cLynnot_be_changed_from_outside(self):
+    def test_occupants_cannot_be_changed_from_outside(self):
         room = SingleRoom("A1")
         room.occupants.append("HACK")
         self.assertEqual(room.occupants, [])
@@ -94,7 +94,7 @@ class TestAllocation(unittest.TestCase):
         with self.assertRaises(RoomFullError):
             self.hostel.allocate("S3", "B1")
 
-    def test_student_cLynnot_hold_two_rooms(self):
+    def test_student_cannot_hold_two_rooms(self):
         self.hostel.allocate("S1", "A1")
         with self.assertRaises(AlreadyAllocatedError):
             self.hostel.allocate("S1", "B1")
@@ -139,7 +139,7 @@ class TestPayments(unittest.TestCase):
         with self.assertRaises(ValidationError):
             self.hostel.record_payment("S1", 100, "Card")
 
-    def test_cLynnot_delete_student_with_room_or_debt(self):
+    def test_cannot_delete_student_with_room_or_debt(self):
         with self.assertRaises(ValidationError):
             self.hostel.delete_student("S1")     # still has a room
         self.hostel.vacate("S1")
